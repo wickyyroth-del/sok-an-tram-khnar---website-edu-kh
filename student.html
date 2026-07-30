@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ព័ត៌មានសិស្ស - វិទ្យាល័យ សុខអានត្រាំខ្នារ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="home.html" class="logo-container">
+                <div class="school-logo-img">🏫</div>
+                <div class="school-title-text">វិទ្យាល័យ សុខអានត្រាំខ្នារ</div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="home.html">ទំព័រដើម</a></li>
+                <li><a href="student.html">ព័ត៌មានសិស្ស</a></li>
+                <li><a href="classes.html">ថ្នាក់រៀន</a></li>
+                <li><a href="about.html">ព័ត៌មានសាលា</a></li>
+                <li><a href="location.html">ទីតាំងសាលា</a></li>
+                <li><a href="#" onclick="logout()" class="logout-btn">ចាកចេញ</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <div class="page-header">
+            <h1>ព័ត៌មានផ្ទាល់ខ្លួនរបស់សិស្ស</h1>
+            <p>ព័ត៌មានលម្អិត និងកំណត់ត្រាសិក្សា</p>
+        </div>
+
+        <div class="glass-card profile-card">
+            <div class="profile-avatar-container">
+                <div class="avatar-large">👤</div>
+            </div>
+            <div class="profile-details">
+                <div class="detail-item">
+                    <span>ឈ្មោះពេញ</span>
+                    <strong id="profileName">-</strong>
+                </div>
+                <div class="detail-item">
+                    <span>អត្តលេខសិស្ស</span>
+                    <strong id="profileID">-</strong>
+                </div>
+                <div class="detail-item">
+                    <span>ថ្នាក់រៀន</span>
+                    <strong id="profileClass">-</strong>
+                </div>
+                <div class="detail-item">
+                    <span>ភេទ</span>
+                    <strong id="profileGender">-</strong>
+                </div>
+                <div class="detail-item">
+                    <span>ថ្ងៃខែឆ្នាំកំណើត</span>
+                    <strong id="profileDOB">-</strong>
+                </div>
+                <div class="detail-item">
+                    <span>ចំណាត់ថ្នាក់</span>
+                    <strong id="profileRank" style="color: var(--secondary-blue);">-</strong>
+                </div>
+                <div class="detail-item">
+                    <span>អវត្តមាន</span>
+                    <strong id="profileAttendance" style="color: #dc2626;">-</strong>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 វិទ្យាល័យ សុខអានត្រាំខ្នារ - រក្សាសិទ្ធិគ្រប់យ៉ាង</p>
+    </footer>
+
+    <script src="js/students.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

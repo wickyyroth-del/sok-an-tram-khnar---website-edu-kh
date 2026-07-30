@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ទំព័រដើម - វិទ្យាល័យ សុខអានត្រាំខ្នារ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="home.html" class="logo-container">
+                <div class="school-logo-img">🏫</div>
+                <div class="school-title-text">វិទ្យាល័យ សុខអានត្រាំខ្នារ</div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="home.html">ទំព័រដើម</a></li>
+                <li><a href="student.html">ព័ត៌មានសិស្ស</a></li>
+                <li><a href="classes.html">ថ្នាក់រៀន</a></li>
+                <li><a href="about.html">ព័ត៌មានសាលា</a></li>
+                <li><a href="location.html">ទីតាំងសាលា</a></li>
+                <li><a href="#" onclick="logout()" class="logout-btn">ចាកចេញ</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <div class="glass-card dash-welcome">
+            <div>
+                <h2>សូមស្វាគមន៍, <span id="dashWelcomeName">...</span>!</h2>
+                <p>ប្រព័ន្ធគ្រប់គ្រងព័ត៌មានសិស្ស វិទ្យាល័យ សុខអានត្រាំខ្នារ</p>
+            </div>
+            <div>
+                <span id="dashDate" class="glass-card" style="padding: 10px 15px; font-weight: 600;"></span>
+            </div>
+        </div>
+
+        <div class="dash-stats-grid">
+            <div class="glass-card stat-card">
+                <div class="stat-icon">🎓</div>
+                <div class="stat-info">
+                    <h4>ថ្នាក់រៀនបច្ចុប្បន្ន</h4>
+                    <p id="dashClassName">-</p>
+                </div>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-info">
+                    <h4>សិស្សសរុបក្នុងសាលា</h4>
+                    <p>២៤០ នាក់</p>
+                </div>
+            </div>
+            <div class="glass-card stat-card">
+                <div class="stat-icon">🏫</div>
+                <div class="stat-info">
+                    <h4>ថ្នាក់រៀនសរុប</h4>
+                    <p>៦ ថ្នាក់</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 វិទ្យាល័យ សុខអានត្រាំខ្នារ - រក្សាសិទ្ធិគ្រប់យ៉ាង</p>
+    </footer>
+
+    <script src="js/students.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
